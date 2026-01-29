@@ -1,0 +1,215 @@
+{
+  "common": {
+    "churchName": "Ethiopian Evangelical Church of Philadelphia",
+    "address": "822 Lincoln Ave, Prospect Park, PA 19076",
+    "email": "phillyethiochurch@gmail.com",
+    "planVisit": "Plan a Visit",
+    "watchLive": "Watch Live",
+    "give": "Give",
+    "learnMore": "Learn More",
+    "joinUs": "Join Us",
+    "viewAll": "View All",
+    "submit": "Submit",
+    "required": "Required",
+    "success": "Success",
+    "error": "Error"
+  },
+  "nav": {
+    "home": "Home",
+    "newHere": "New Here",
+    "ministries": "Ministries",
+    "watch": "Watch",
+    "events": "Events",
+    "give": "Give",
+    "connect": "Connect"
+  },
+  "home": {
+    "headline": "A Christ-centered church for all generations",
+    "subheadline": "Worship. Word. Prayer. Community.",
+    "welcomeTitle": "Welcome to EECP",
+    "welcomeText": "We are a vibrant, bilingual community of believers committed to spreading the Gospel, growing in faith, and serving one another in love. Whether you're seeking a church home or just exploring, you're welcome here.",
+    "servicesTitle": "Service Times",
+    "locationTitle": "Our Location",
+    "getDirections": "Get Directions",
+    "nextStepsTitle": "Take Your Next Step",
+    "nextStepsText": "Ready to go deeper in your faith journey? Join a home group, serve in a ministry, or connect with our community.",
+    "joinHomeGroup": "Join a Home Group",
+    "startServing": "Start Serving"
+  },
+  "services": {
+    "sunday": {
+      "title": "Sunday Worship",
+      "day": "Sunday",
+      "time": "10:00 AM - 12:30 PM",
+      "description": "Prayer, Worship, Sermon (English & Amharic)"
+    },
+    "youngAdults": {
+      "title": "Young Adults Bible Study",
+      "day": "Tuesday",
+      "time": "7:00 PM - 9:30 PM",
+      "description": "Bible study in Amharic & English"
+    },
+    "morningBible": {
+      "title": "Morning Bible Study",
+      "day": "Monday - Friday",
+      "time": "6:00 AM - 10:00 AM",
+      "description": "Amharic Bible study on Zoom"
+    },
+    "midweek": {
+      "title": "Midweek Service",
+      "day": "Wednesday",
+      "time": "6:30 PM - 8:00 PM",
+      "description": "Amharic service on Zoom"
+    },
+    "prayerNight": {
+      "title": "Prayer Night",
+      "day": "Friday",
+      "time": "6:00 PM - 11:00 PM",
+      "description": "In-person prayer at church"
+    },
+    "homeGroups": {
+      "title": "Home Groups",
+      "day": "Mon / Tue / Thu",
+      "time": "6:00 PM",
+      "description": "Location varies"
+    }
+  },
+  "newHere": {
+    "title": "Plan Your Visit",
+    "subtitle": "We can't wait to meet you!",
+    "intro": "Whether this is your first time at church or you're looking for a new church home, we want to make your visit as welcoming as possible.",
+    "expectTitle": "What to Expect",
+    "expectItems": {
+      "parking": "Free parking is available in our lot",
+      "welcome": "Greeters will welcome you at the door",
+      "service": "Our service is bilingual (English & Amharic)",
+      "kids": "Children are welcome in our service",
+      "duration": "Service typically lasts 2-2.5 hours"
+    },
+    "bringTitle": "What to Bring",
+    "bringText": "Just bring yourself! Dress is casual and comfortable. We have Bibles available if you need one.",
+    "questionsTitle": "Have Questions?",
+    "questionsText": "Feel free to reach out to us before your visit. We'd love to hear from you!",
+    "contactUs": "Contact Us"
+  },
+  "ministries": {
+    "title": "Our Ministries",
+    "subtitle": "Serving God and Our Community",
+    "intro": "At EECP, we believe that every member has unique gifts to offer. Our ministries provide opportunities for spiritual growth, fellowship, and service.",
+    "worship": {
+      "title": "Worship Ministry",
+      "description": "Our worship team leads the congregation in praise through music, creating an atmosphere of reverence and celebration."
+    },
+    "youth": {
+      "title": "Youth & Young Adults",
+      "description": "Building the next generation of believers through Bible study, fellowship, and mentorship."
+    },
+    "prayer": {
+      "title": "Prayer Ministry",
+      "description": "Dedicated intercessors who lift up the needs of our church, community, and world."
+    },
+    "women": {
+      "title": "Women's Ministry",
+      "description": "Empowering women through fellowship, Bible study, and mutual support in their faith journey."
+    },
+    "men": {
+      "title": "Men's Ministry",
+      "description": "Encouraging men to be spiritual leaders in their homes and community."
+    },
+    "children": {
+      "title": "Children's Ministry",
+      "description": "Teaching children the Word of God in fun, age-appropriate ways."
+    },
+    "outreach": {
+      "title": "Outreach & Missions",
+      "description": "Sharing the love of Christ locally and globally through service and evangelism."
+    },
+    "homeGroups": {
+      "title": "Home Groups",
+      "description": "Small group gatherings for deeper fellowship, prayer, and Bible study in a home setting."
+    },
+    "getInvolved": "Get Involved",
+    "getInvolvedText": "Interested in serving? We'd love to help you find the right ministry fit."
+  },
+  "watch": {
+    "title": "Watch Live",
+    "subtitle": "Join us online from anywhere",
+    "intro": "Can't make it in person? Join our worship services live on YouTube. You can also catch up on past sermons anytime.",
+    "liveStream": "Live Stream",
+    "liveStreamText": "Our Sunday service streams live at 10:00 AM ET",
+    "watchOnYoutube": "Watch on YouTube",
+    "pastSermons": "Past Sermons",
+    "pastSermonsText": "Browse our archive of past messages and be encouraged in your faith.",
+    "viewChannel": "View Our Channel",
+    "schedule": "Online Schedule",
+    "scheduleItems": {
+      "sunday": "Sunday Worship: 10:00 AM ET (Live)",
+      "morning": "Morning Bible Study: Mon-Fri 6:00 AM ET (Zoom)",
+      "midweek": "Midweek Service: Wed 6:30 PM ET (Zoom)"
+    }
+  },
+  "events": {
+    "title": "Upcoming Events",
+    "subtitle": "Join us for fellowship and growth",
+    "noEvents": "No upcoming events at this time. Check back soon!",
+    "location": "Location",
+    "date": "Date",
+    "time": "Time",
+    "language": "Language",
+    "inPerson": "In Person",
+    "online": "Online (Zoom)",
+    "recurring": "Recurring"
+  },
+  "give": {
+    "title": "Give",
+    "subtitle": "Partner with us in Kingdom work",
+    "intro": "Your generosity enables us to share the Gospel, support our community, and expand God's Kingdom. Thank you for your faithful giving.",
+    "verseText": "\"Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.\"",
+    "verseRef": "2 Corinthians 9:7",
+    "tithesTitle": "Tithes & Offerings",
+    "tithesText": "Support the ongoing ministry and operations of our church.",
+    "giveTithes": "Give Tithes & Offering",
+    "buildingTitle": "Building Fund",
+    "buildingText": "Help us expand our facilities to serve more families and ministries.",
+    "giveBuildingFund": "Give to Building Fund",
+    "secureNote": "All giving is secure and processed through Tithe.ly, a trusted giving platform used by thousands of churches.",
+    "otherWays": "Other Ways to Give",
+    "otherWaysText": "You can also give in person during our Sunday service or mail a check to our church address."
+  },
+  "connect": {
+    "title": "Connect With Us",
+    "subtitle": "We'd love to hear from you",
+    "intro": "Whether you have questions, prayer requests, or want to get involved, we're here to help. Fill out the form below and someone from our team will reach out.",
+    "formTitle": "Contact Form",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "preferredLanguage": "Preferred Language",
+    "english": "English",
+    "amharic": "Amharic",
+    "both": "Both",
+    "interests": "I'm interested in...",
+    "interestOptions": {
+      "visiting": "Visiting this Sunday",
+      "homeGroup": "Joining a Home Group",
+      "serving": "Serving in a Ministry",
+      "youth": "Youth/Young Adults",
+      "prayer": "Prayer Request"
+    },
+    "message": "Message",
+    "messagePlaceholder": "Tell us more about how we can help you...",
+    "submitButton": "Send Message",
+    "successMessage": "Thank you for reaching out! Someone from our team will contact you soon.",
+    "errorMessage": "There was an error submitting your form. Please try again."
+  },
+  "footer": {
+    "description": "A Christ-centered Ethiopian Evangelical church serving the Philadelphia area.",
+    "quickLinks": "Quick Links",
+    "serviceTimesTitle": "Service Times",
+    "sundayService": "Sunday: 10:00 AM - 12:30 PM",
+    "connectTitle": "Connect",
+    "followYoutube": "Follow us on YouTube",
+    "copyright": "Ethiopian Evangelical Church of Philadelphia. All rights reserved."
+  }
+}
